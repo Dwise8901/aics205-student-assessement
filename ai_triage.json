@@ -1,0 +1,8 @@
+{
+  "status": "TEMPLATE_NOT_EXPERIMENTAL_DATA",
+  "model_name": "[enter model name/version]",
+  "run_timestamp": "[ISO-8601 timestamp with timezone]",
+  "dataset": "[holdout dataset identifier/version]",
+  "records": [],
+  "notes": "Replace this template with the original model output. Do not invent findings or treat this placeholder as evidence."
+}

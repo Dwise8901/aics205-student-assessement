@@ -1,0 +1,9 @@
+{
+  "status": "TEMPLATE_NOT_EXPERIMENTAL_DATA",
+  "test_run_id": "[hardened run ID]",
+  "timestamp": "[ISO-8601 timestamp with timezone]",
+  "environment": "[lab VM and hardened service mode]",
+  "input_file": "hardened_inputs.csv",
+  "checks": [],
+  "notes": "Replace with unaltered output from the authorised hardened run."
+}

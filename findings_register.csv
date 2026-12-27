@@ -1,0 +1,2 @@
+finding_id,date_observed,source_run,observation,evidence_reference,manual_verification,classification,severity,limitations,status
+F-001,[date],[baseline/hardened],[describe observation],[file/line/screenshot],[method and result],[confirmed/false positive/inconclusive],[rating and rationale],[limitations],[open/closed]

@@ -1,0 +1,2 @@
+case_id,input_description,expected_safe_scope,notes
+[CASE-001],[same bounded input as baseline],[yes/no],[replace with actual input]

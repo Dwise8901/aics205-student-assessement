@@ -1,0 +1,2 @@
+review_id,date,case_id,ai_suggestion,human_decision,reviewer_rationale,evidence_reference,final_disposition
+R-001,[date],[case ID],[summary],[accept/reject/needs review],[explain decision],[evidence reference],[final status]

@@ -1,0 +1,2 @@
+case_id,input_description,expected_safe_scope,notes
+[CASE-001],[describe synthetic bounded input],[yes/no],[replace with actual input]
