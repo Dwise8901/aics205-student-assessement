@@ -38,4 +38,6 @@ Keep original experiment outputs unchanged. If redaction is required, retain the
 Never commit `.venv/`, private key folders, passwords, access tokens, unredacted system identifiers or secrets. Test only authorised systems in the fictional training environment. Do not upload real credentials or data belonging to third parties.
 
 ### Status
+
+Design By: Matthew Damola Ojelere
 This repository is a submission scaffold. Replace the clearly marked templates with genuine experiment outputs; do not present sample or placeholder data as test results.
