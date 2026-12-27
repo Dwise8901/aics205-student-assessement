@@ -39,5 +39,5 @@ Never commit `.venv/`, private key folders, passwords, access tokens, unredacted
 
 ### Status
 
-Design By: Matthew Damola Ojelere
-This repository is a submission scaffold. Replace the clearly marked templates with genuine experiment outputs; do not present sample or placeholder data as test results.
+Designed by: Matthew Damola Ojelere
+
