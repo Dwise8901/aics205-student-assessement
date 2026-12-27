@@ -1,0 +1,15 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.env
+*.pem
+*.key
+id_rsa
+id_ed25519
+.ssh/
+secrets/
+*.token
+.DS_Store
+Thumbs.db
